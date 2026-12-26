@@ -1,0 +1,4 @@
+waybill_no,date,quantity,unit_price,total,note
+SAMPLE-001,2026-12-20,10,12.50,125.00,synthetic sample data
+SAMPLE-002,2026-12-20,4,30.00,120.00,synthetic sample data
+SAMPLE-003,2026-12-21,7,9.80,68.60,synthetic sample data
